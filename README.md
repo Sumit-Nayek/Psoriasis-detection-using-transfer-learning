@@ -5,7 +5,7 @@
 [![Keras](https://img.shields.io/badge/Keras-Deep%20Learning-red.svg)]()
 [![License](https://img.shields.io/badge/License-MIT-green.svg)]()
 
-## 📌 Overview
+## Overview
 
 Psoriasis is a chronic autoimmune skin disease that causes inflammation, redness, scaling, and skin lesions. Early diagnosis is essential for effective treatment, but manual diagnosis requires experienced dermatologists and may not always be readily available.
 
