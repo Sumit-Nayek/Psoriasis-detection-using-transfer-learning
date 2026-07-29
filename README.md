@@ -1,4 +1,5 @@
-# 🩺 Psoriasis Detection using Transfer Learning
+<img width="1408" height="768" alt="Gemini_Generated_Image_d24k1fd24k1fd24k" src="https://github.com/user-attachments/assets/560ecc92-1c46-4401-ad97-1b53b8c79546" />
+
 
 [![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)]()
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-orange.svg)]()
